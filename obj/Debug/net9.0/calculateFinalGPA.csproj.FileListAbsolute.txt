@@ -1,0 +1,14 @@
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/bin/Debug/net9.0/calculateFinalGPA
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/bin/Debug/net9.0/calculateFinalGPA.deps.json
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/bin/Debug/net9.0/calculateFinalGPA.runtimeconfig.json
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/bin/Debug/net9.0/calculateFinalGPA.dll
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/bin/Debug/net9.0/calculateFinalGPA.pdb
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/calculateFinalGPA.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/calculateFinalGPA.AssemblyInfoInputs.cache
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/calculateFinalGPA.AssemblyInfo.cs
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/calculateFinalGPA.csproj.CoreCompileInputs.cache
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/calculateFinalGPA.dll
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/refint/calculateFinalGPA.dll
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/calculateFinalGPA.pdb
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/calculateFinalGPA.genruntimeconfig.cache
+/Users/aryawp/Documents/dotnet/calculateFinalGPA/obj/Debug/net9.0/ref/calculateFinalGPA.dll
